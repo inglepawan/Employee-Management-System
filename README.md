@@ -18,3 +18,4 @@ If you are developing a production application, we recommend using TypeScript wi
 This is my new project
 
 New Commits with added features will be added soon.
+New Commits with added features will be added in a while.
