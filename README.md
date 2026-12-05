@@ -19,3 +19,5 @@ This is my new project
 
 New Commits with added features will be added soon.
 New Commits with added features will be added in a while.
+
+Proceeding with the new target that has to be completed.
