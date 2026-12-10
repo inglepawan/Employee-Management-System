@@ -23,3 +23,5 @@ New Commits with added features will be added in a while.
 Proceeding with the new target that has to be completed.
 
 I've started earning backend. Soon I'll start integrating backend with frontend.
+
+This will be done in a while 
